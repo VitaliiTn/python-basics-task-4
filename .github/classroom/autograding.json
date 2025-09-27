@@ -1,0 +1,64 @@
+{
+  "tests": [
+    {
+      "name": "Test Sum of Numbers",
+      "setup": "",
+      "run": "python -m pytest test_main.py::test_sum_of_numbers -v",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 20
+    },
+    {
+      "name": "Test Factorial", 
+      "setup": "",
+      "run": "python -m pytest test_main.py::test_factorial -v",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 20
+    },
+    {
+      "name": "Test Find First Negative",
+      "setup": "",
+      "run": "python -m pytest test_main.py::test_find_first_negative -v",
+      "input": "",
+      "output": "",
+      "comparison": "included", 
+      "timeout": 10,
+      "points": 20
+    },
+    {
+      "name": "Test Sum Edge Cases",
+      "setup": "",
+      "run": "python -m pytest test_main.py::test_sum_edge_cases -v",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 15
+    },
+    {
+      "name": "Test Factorial Edge Cases",
+      "setup": "",
+      "run": "python -m pytest test_main.py::test_factorial_edge_cases -v",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 15
+    },
+    {
+      "name": "Test Find Negative Edge Cases",
+      "setup": "",
+      "run": "python -m pytest test_main.py::test_find_negative_edge_cases -v",
+      "input": "",
+      "output": "",
+      "comparison": "included",
+      "timeout": 10,
+      "points": 10
+    }
+  ]
+}
